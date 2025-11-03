@@ -1,0 +1,2 @@
+"node_modules/" 
+-e "\n# Logs\n*.log\n\n# Environment files\n.env\n\n# Build outputs\ndist/\ncoverage/" 
